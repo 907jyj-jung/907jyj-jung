@@ -10,18 +10,18 @@ I build local-first systems and protocol engines bridging **xAI Grok**, **Anthro
 
 | Repository | What It Solves | Core Engineering |
 | :--- | :--- | :--- |
-| [**patchsynth**](https://github.com/907jyj-jung/patchsynth) | **AST-Level Multi-Branch Semantic Synthesizer & Evolutionary Code Merger** — decomposes competing Claude, Gemini, GPT, and Grok branches at the individual class-method/symbol AST level, catches cross-branch arity conflicts `git merge` misses, unions tests, and synthesizes a single Super-Patch that beats every individual branch. | TypeScript Compiler API · Cross-branch arity graph · Structural import/class splicing · Coordinate ascent + coupled pairwise crossover · McCabe CC tie-breaker |
-| [**vm-intern**](https://github.com/907jyj-jung/vm-intern) | **Supervised Isolated Worker MCP Server** — lets subscribed frontier AIs (Claude Code, Gemini CLI, Codex, Grok Build, Cursor) offload file edits & test-fix loops to local/small models (Ollama/vLLM) inside isolated Git worktree or Docker sandboxes. | MCP Server · `allowedFiles` contract · Error-signature Circuit Breaker · Explicit Approval Gate · Zero runtime deps |
-| [**wirefork**](https://github.com/907jyj-jung/wirefork) | **4-Way LLM Wire-Protocol Translator & Session Fork Proxy** — translates requests, tool calls, and responses bidirectionally across Anthropic Claude ↔ Google Gemini ↔ OpenAI GPT ↔ xAI Grok, records redacted `.tape.jsonl`, and replays offline in CI at zero cost. | 4-way Canonical IR · Tool-call translation · Secret redaction · Mid-session Turn Fork · Zero runtime deps |
+| [**patchsynth**](https://github.com/907jyj-jung/patchsynth) `v0.2` | **AST-Level Multi-Branch Semantic Synthesizer & 4-Model Racer** — spawns or parses competing Claude, Gemini, GPT, and Grok branches at the class-method/symbol AST level, detects cross-branch arity & missing-export conflicts, and synthesizes a single Super-Patch beating every individual branch. | TypeScript Compiler API · Cross-file export & arity graph · Structural import/class splicing · Coordinate ascent + coupled pairwise crossover · Fast `--typecheck` pruning · MCP server |
+| [**vm-intern**](https://github.com/907jyj-jung/vm-intern) `v0.2` | **Supervised Isolated Worker MCP Server** — lets subscribed frontier AIs (Claude Code, Gemini CLI, Codex, Grok Build, Cursor) offload file edits & test-fix loops to local/small models (Ollama/vLLM) inside isolated Git worktree or Docker (`--network none`) sandboxes. | 7-tool MCP lifecycle · `allowedFiles` + `readOnlyFiles` · Anti-cheat Test Integrity Gate w/ auto-rollback · Error-signature Circuit Breaker · Persistent USD/token savings ledger |
+| [**wirefork**](https://github.com/907jyj-jung/wirefork) `v0.2` | **4-Way LLM Wire-Protocol Translator, SSE Recorder & Session Fork Proxy** — translates requests, tool calls, and live SSE streams bidirectionally across Anthropic Claude ↔ Google Gemini ↔ OpenAI GPT ↔ xAI Grok, supports live mid-session `--execute` forking, and replays JSON/SSE offline at zero cost. | 4-way Canonical IR · Live SSE streaming tee & native SSE replay · Secret redaction · Live Turn Fork · Interactive Trace Inspector UI · Zero runtime deps |
 | [**with-grok-builder**](https://github.com/907jyj-jung/with-grok-builder) | **Grok Bot Studio** — Human-in-the-loop voice-to-bot agent studio powered by xAI Grok & Voice STT (`grok-voice-transcribe-2.0`). | `Express` · `Zod` · `Vitest` · Hard HTTP `403` approval gate before disk generation |
 
 ---
 
 ### Engineering Principles
 
-- **Compiler & Execution Truth Over Heuristics:** Parse real ASTs, verify cross-branch arity graphs, and validate syntheses against live test suites rather than guessing with regexes or text debate.
-- **Deterministic Gates First:** Enforce file boundaries, approval states, and unit tests in code before trusting probabilistic outputs.
-- **Protocol-Native Interoperability:** Build against open wire schemas and MCP across Grok, Claude, GPT, and Gemini rather than locking into a single vendor.
+- **Compiler & Execution Truth Over Heuristics:** Parse real ASTs, verify cross-branch arity/export graphs, and validate syntheses against live test suites rather than guessing with regexes or text debate.
+- **Deterministic Gates First:** Enforce file boundaries, immutable test integrity, approval states, and circuit breakers in code before trusting probabilistic outputs.
+- **Protocol-Native Interoperability:** Build against open wire schemas (JSON + SSE) and MCP across Grok, Claude, GPT, and Gemini rather than locking into a single vendor.
 
 ---
 
