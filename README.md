@@ -1,8 +1,8 @@
 ### Hi, I'm JYJ Jung (`@907jyj-jung`)
 
-**Indie Builder** focused on **AI Agent Infrastructure**, **Compiler-Level Multi-Model Synthesis**, and **AI Search / Agent Discoverability Systems**.
+**Indie Builder** focused on **Binary Reverse Engineering & Formal Verification**, **Compiler-Level Multi-Model Synthesis**, and **AI Agent Infrastructure**.
 
-I build local-first systems and protocol engines bridging **xAI Grok**, **Anthropic Claude**, **OpenAI GPT**, and **Google Gemini** — emphasizing AST-level semantic correctness, sandboxed execution, deterministic safety gates, and machine-readable GEO standards (`llms.txt`, `AGENTS.md`, Schema.org JSON-LD).
+I build local-first systems and protocol engines bridging **xAI Grok**, **Anthropic Claude**, **OpenAI GPT**, and **Google Gemini** — emphasizing binary/AST-level semantic equivalence, sandboxed execution, deterministic safety gates, and machine-readable GEO standards (`llms.txt`, `AGENTS.md`, Schema.org JSON-LD).
 
 ---
 
@@ -10,6 +10,7 @@ I build local-first systems and protocol engines bridging **xAI Grok**, **Anthro
 
 | Repository | What It Solves | Core Engineering |
 | :--- | :--- | :--- |
+| [**binoracle**](https://github.com/907jyj-jung/binoracle) `v0.1` | **Zero-Dependency Binary Reverse Engineering Engine & CEGIS Differential Equivalence Prover** — decodes raw WebAssembly 1.0 binaries from scratch, lifts stack bytecode symbolically, analyzes PE/ELF/WASM Shannon entropy, and executes opaque `.wasm` binaries natively in V8 across 1,000+ adversarial fuzz vectors to catch & auto-repair AI decompilation bugs. | From-scratch LEB128/WASM 1.0 decoder (55+ opcodes) · Symbolic stack lifter & crypto fingerprinter · 1,000-vector V8 Differential Oracle · 4-LLM CEGIS loop · Dark-mode Workbench UI · MCP server |
 | [**patchsynth**](https://github.com/907jyj-jung/patchsynth) `v0.2` | **AST-Level Multi-Branch Semantic Synthesizer & 4-Model Racer** — spawns or parses competing Claude, Gemini, GPT, and Grok branches at the class-method/symbol AST level, detects cross-branch arity & missing-export conflicts, and synthesizes a single Super-Patch beating every individual branch. | TypeScript Compiler API · Cross-file export & arity graph · Coordinate ascent + coupled pairwise crossover · Fast `--typecheck` pruning · MCP server |
 | [**repogeo**](https://github.com/907jyj-jung/repogeo) `v0.1` | **GitHub GEO Auditor, BM25 RAG Simulator & Discovery Compiler** — audits how well ChatGPT, Perplexity, Grok, Gemini & coding agents retrieve a repo, compiles AST-backed `llms.txt` / `llms-full.txt` / `AGENTS.md` / Schema.org JSON-LD docs, and discovers high-star `awesome-*` lists. | Okapi BM25 RAG chunk simulator · 10-dimension GEO audit · TypeScript AST API extraction · Schema.org `SoftwareSourceCode` + `FAQPage` JSON-LD · 4-LLM citation probe |
 | [**vm-intern**](https://github.com/907jyj-jung/vm-intern) `v0.2` | **Supervised Isolated Worker MCP Server** — lets subscribed frontier AIs (Claude Code, Gemini CLI, Codex, Grok Build, Cursor) offload file edits & test-fix loops to local/small models (Ollama/vLLM) inside isolated Git worktree or Docker (`--network none`) sandboxes. | 7-tool MCP lifecycle · `allowedFiles` + `readOnlyFiles` · Anti-cheat Test Integrity Gate w/ auto-rollback · Circuit Breaker · Persistent savings ledger |
