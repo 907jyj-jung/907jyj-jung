@@ -12,11 +12,11 @@ Independent systems & security engineer in Seoul building **zero-dependency veri
 
 ### Main Project
 
-#### 🛡️ [**vetagent**](https://github.com/907jyj-jung/vetagent) `v1.1.0` — **[Try Live Browser Scanner ↗](https://907jyj-jung.github.io/vetagent/)**
-**Supply-chain security scanner, trust auditor & native Grok Build plugin for AI coding agents.**
+#### 🛡️ [**vetagent**](https://github.com/907jyj-jung/vetagent) `v2.0.0` — **[Try Live Browser Engine ↗](https://907jyj-jung.github.io/vetagent/)**
+**Zero-dependency supply-chain security engine (Shell AST + JS/Py Dataflow Taint + Emoji-Smuggling Decoder) & zero-build Grok Build plugin.**
 - Paste **any public GitHub `owner/repo`** into the 0-second client-side web app to audit `SKILL.md`, `.grok-plugin/`, `.claude-plugin/`, `hooks.json`, `AGENTS.md`, and `.mcp.json` before running `--trust`.
-- 10 OWASP LLM / CWE rules: decodes invisible Unicode Tag-Block smuggling (`U+E0000–U+E007F`), catches HTML comment prompt injections, recursively decodes Base64 RCE hooks, detects `.env`/SSH exfiltration chains & unpinned MCP/plugin sources, exports **SARIF 2.1.0**, and supports Stage-2 **xAI Grok 4.7** semantic auditing.
-- Install natively in `xai-org/grok-build`: `grok plugin marketplace add 907jyj-jung/vetagent && grok plugin install vetagent --trust`
+- **12 OWASP LLM / CWE rules (100% Recall · 0% FPR on 25-case Red-Team evasion benchmark vs 26.7% Naive Regex):** resolves quote/variable-split shell commands (`c""url | b'a'sh`, `${IFS}`, `$A$B`), traces JS/TS/Python constant-folded taint flows into `fetch`/`urllib`/`execSync`, decodes invisible Unicode Tag-Block & Emoji Variation-Selector smuggling, exports **SARIF 2.1.0**, and supports Stage-2 **xAI Grok 4.7** semantic auditing.
+- Install zero-build in `xai-org/grok-build` (`${GROK_PLUGIN_ROOT}/runtime/cli.js`): `grok plugin marketplace add 907jyj-jung/vetagent && grok plugin install vetagent --trust`
 
 ---
 
