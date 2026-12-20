@@ -8,7 +8,7 @@
   <text x="38" y="116" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="10">• WASM 1.0 decoder</text>
   <text x="38" y="132" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="10">• 1,000-vec V8 oracle</text>
   <text x="38" y="148" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="10">• CEGIS repair loop</text>
-  <text x="38" y="170" fill="#34d399" font-family="ui-monospace,monospace" font-size="10">v0.1.0 · 0 deps</text>
+  <text x="38" y="170" fill="#34d399" font-family="ui-monospace,monospace" font-size="10">v0.2.0 · 0 deps</text>
 
   <rect x="200" y="48" width="166" height="136" rx="10" fill="#111114" stroke="#3f3f46"/>
   <text x="214" y="74" fill="#fafafa" font-family="ui-monospace,monospace" font-size="13" font-weight="700">patchsynth</text>
