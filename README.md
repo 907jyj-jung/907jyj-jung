@@ -12,7 +12,7 @@ Independent systems & security engineer in Seoul building **zero-dependency veri
 
 ### Main Project
 
-#### 🛡️ [**vetagent**](https://github.com/907jyj-jung/vetagent) `v1.0.0` — **[Try Live Browser Scanner ↗](https://907jyj-jung.github.io/vetagent/)**
+#### 🛡️ [**vetagent**](https://github.com/907jyj-jung/vetagent) `v1.1.0` — **[Try Live Browser Scanner ↗](https://907jyj-jung.github.io/vetagent/)**
 **Supply-chain security scanner, trust auditor & native Grok Build plugin for AI coding agents.**
 - Paste **any public GitHub `owner/repo`** into the 0-second client-side web app to audit `SKILL.md`, `.grok-plugin/`, `.claude-plugin/`, `hooks.json`, `AGENTS.md`, and `.mcp.json` before running `--trust`.
 - 10 OWASP LLM / CWE rules: decodes invisible Unicode Tag-Block smuggling (`U+E0000–U+E007F`), catches HTML comment prompt injections, recursively decodes Base64 RCE hooks, detects `.env`/SSH exfiltration chains & unpinned MCP/plugin sources, exports **SARIF 2.1.0**, and supports Stage-2 **xAI Grok 4.7** semantic auditing.
